@@ -24,7 +24,7 @@ Total|Women|Number|Others
 |18|3|6|11|
 
 #### Video link:
-https://www.youtube.com/watch?v=PXXszThsdRY
+
 
 
 
