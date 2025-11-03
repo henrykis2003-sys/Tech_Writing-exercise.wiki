@@ -52,8 +52,10 @@ This displays your most recent typed messages, allowing quick edits or resubmiss
 
 ## Result
 
-The assistant responds to your input in real time.
+The assistant responds to your input in real time. The green tick appears.
 You can continue chatting, send additional messages, or recall previous entries for faster interaction.
+
+See: 
 
 ## Example
 
