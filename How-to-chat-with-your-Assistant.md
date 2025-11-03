@@ -55,7 +55,7 @@ This displays your most recent typed messages, allowing quick edits or resubmiss
 The assistant responds to your input in real time. The green tick appears.
 You can continue chatting, send additional messages, or recall previous entries for faster interaction.
 
-See: 
+See: ![Successful chat](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/bc5622e2eb8cd8b89614e837fac5fcb1014083dd/Successful%20Communication.webp)
 
 ## Example
 
