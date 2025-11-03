@@ -17,8 +17,7 @@ This feature ensures a structured workflow, helping users track multiple discuss
 
 ### Illustration: Conversation Lifecycle
 
-[[File:Joule_Conversation_Lifecycle.png|center|800px|alt=Joule Conversation Lifecycle: Active → Expired → Deleted]]
-(Replace this placeholder with your uploaded image filename in the Wiki repository.)
+![Joule](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/e6e39f7e5b5cdf96961cc44d34402d2cbba07f04/Joule.png)
 
 ## Example Scenario
 
@@ -29,3 +28,6 @@ After completing her reports, she leaves the system idle overnight.
 The next morning, Joule marks the conversations as expired due to inactivity exceeding 8 hours.
 Maria can still review her previous responses, but she cannot continue chatting within those threads.
 After seven days, the expired conversations are automatically deleted, keeping her workspace clean and manageable.
+
+## Reference 
+see [https://help.sap.com](mailto:https://help.sap.com)
