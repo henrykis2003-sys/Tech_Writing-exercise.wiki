@@ -36,6 +36,7 @@ See:![Add](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83d
 * Select Delete from the available options.
 
 * Confirm the deletion to remove the conversation permanently.
+See ![Delate](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20DELETE.png)
 
 ## Result
 
