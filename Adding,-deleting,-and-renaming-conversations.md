@@ -15,6 +15,8 @@ This feature helps you organize your interactions efficiently and maintain a cle
 
 * The conversation title is automatically generated based on the first request-response interaction within the thread.
 
+See:![Add](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/HOW%20TO%20ADD.png)
+
 ### Step 2: Rename a Conversation
 
 * Hover over the conversation title in the side panel menu.
