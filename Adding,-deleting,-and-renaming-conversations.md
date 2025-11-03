@@ -29,7 +29,7 @@ See:![Add](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83d
 
 * Enter the new name and confirm to save the updated title.
 
-See![Rename1](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%201.png)
+See![Rename1](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%201.png) ![Rename2](https://github.com/henrykis2003-sys/Tech_Writing-exercise/blob/cde83dafc3b3163cd2bf5ddfabdc1cb50efe5da8/RENAME%202.png)
 
 ### Step 3: Delete a Conversation
 
