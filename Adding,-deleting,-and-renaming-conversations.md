@@ -1,0 +1,46 @@
+# How to Add, Delete, and Rename Conversations
+## Summary
+
+You can manage your conversations in the Joule Web Client by adding new ones, renaming existing ones, or deleting those you no longer need.
+This feature helps you organize your interactions efficiently and maintain a clear record of past discussions.
+
+## Steps
+### Step 1: Add a New Conversation
+
+* Open the side panel menu in the Joule Web Client.
+
+* Click the New Conversation icon.
+
+* A new conversation thread will appear.
+
+* The conversation title is automatically generated based on the first request-response interaction within the thread.
+
+### Step 2: Rename a Conversation
+
+* Hover over the conversation title in the side panel menu.
+
+* Select Rename from either:
+
+  * The conversation menu, or
+
+  * The conversation header.
+
+* Enter the new name and confirm to save the updated title.
+
+### Step 3: Delete a Conversation
+
+* Hover over the conversation in the side panel menu or open the action menu from the header.
+
+* Select Delete from the available options.
+
+* Confirm the deletion to remove the conversation permanently.
+
+## Result
+
+* The Joule Web Client updates to reflect your changes:
+
+* A new conversation is created and titled automatically.
+
+* A renamed conversation displays the updated title in the side panel.
+
+* A deleted conversation is permanently removed from your list of conversations.
