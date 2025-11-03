@@ -48,7 +48,7 @@ Conversation starters
 
 To reuse a previous request, press the _Up Arrow_ key while the cursor is in the input field.
 
-This displays your most recent typed messages, allowing quick edits or resubmissions.
+This displays your most recent typed messages, allowing quick edits or resubmissions. Fr any assictance, follow the link: [https://virtualworkforce.ai/erp-email-automation-logistics/](https://virtualworkforce.ai/erp-email-automation-logistics/)
 
 ## Result
 
